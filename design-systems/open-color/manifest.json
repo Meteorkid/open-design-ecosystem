@@ -1,0 +1,30 @@
+{
+  "name": "open-color",
+  "version": "1.0.0",
+  "description": "Open Color design system for Open Design - 190 colors (19 hues × 10 shades)",
+  "author": "Open Design Community",
+  "license": "MIT",
+  "colors": {
+    "gray": { "shades": 10, "primary": "#868e96" },
+    "red": { "shades": 10, "primary": "#e03131" },
+    "pink": { "shades": 10, "primary": "#e64980" },
+    "grape": { "shades": 10, "primary": "#ae3ec9" },
+    "violet": { "shades": 10, "primary": "#7950f2" },
+    "indigo": { "shades": 10, "primary": "#4c6ef5" },
+    "blue": { "shades": 10, "primary": "#339af0" },
+    "cyan": { "shades": 10, "primary": "#22b8cf" },
+    "teal": { "shades": 10, "primary": "#20c997" },
+    "green": { "shades": 10, "primary": "#51cf66" },
+    "lime": { "shades": 10, "primary": "#94d82d" },
+    "yellow": { "shades": 10, "primary": "#fcc419" },
+    "orange": { "shades": 10, "primary": "#ff922b" }
+  },
+  "semantic_mapping": {
+    "primary": "blue-6",
+    "secondary": "gray-6",
+    "success": "teal-6",
+    "warning": "yellow-6",
+    "error": "red-6",
+    "info": "cyan-6"
+  }
+}

@@ -1,0 +1,72 @@
+/* ─────────────────────────────────────────────────────────────────────────
+ * shadcn-base/tokens.css
+ *
+ * Shared foundation tokens for all shadcn-ui form components.
+ * Components import this file and alias component-specific tokens
+ * to these global values, eliminating duplication.
+ *
+ * Usage in component tokens.css:
+ *   @import url('../shadcn-base/tokens.css');
+ *   --input-bg: var(--od-bg);
+ * ───────────────────────────────────────────────────────────────────────── */
+
+:root {
+  /* ── Colors ── */
+  --od-bg: #FFFFFF;
+  --od-surface: #FFFFFF;
+  --od-text: #111827;
+  --od-text-muted: #9CA3AF;
+  --od-border: #E5E7EB;
+  --od-focus: #3B82F6;
+  --od-danger: #DC2626;
+  --od-disabled-bg: #F3F4F6;
+  --od-disabled-text: #9CA3AF;
+  --od-accent: #000000;
+  --od-accent-on: #FFFFFF;
+
+  /* ── Typography ── */
+  --od-font-family: 'Geist', 'Geist Sans', -apple-system, system-ui, sans-serif;
+  --od-font-size-sm: 14px;
+  --od-font-size-base: 16px;
+  --od-font-weight-normal: 400;
+  --od-font-weight-medium: 500;
+
+  /* ── Spacing ── */
+  --od-space-1: 4px;
+  --od-space-2: 8px;
+  --od-space-3: 12px;
+  --od-space-4: 16px;
+  --od-space-6: 24px;
+
+  /* ── Sizing ── */
+  --od-height-sm: 32px;
+  --od-height-default: 40px;
+  --od-height-lg: 48px;
+
+  /* ── Border Radius ── */
+  --od-radius-sm: 6px;
+  --od-radius-md: 8px;
+
+  /* ── Motion ── */
+  --od-transition: 150ms ease-in-out;
+
+  /* ── Focus Ring ── */
+  --od-focus-ring: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+/* ── Dark Mode ── */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --od-bg: #09090B;
+    --od-surface: #18181B;
+    --od-text: #FAFAFA;
+    --od-text-muted: #71717A;
+    --od-border: #27272A;
+    --od-focus: #3B82F6;
+    --od-danger: #DC2626;
+    --od-disabled-bg: #18181B;
+    --od-disabled-text: #71717A;
+    --od-accent: #FAFAFA;
+    --od-accent-on: #09090B;
+  }
+}

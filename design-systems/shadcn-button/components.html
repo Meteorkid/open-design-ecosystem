@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shadcn Button Components</title>
+  <link rel="stylesheet" href="../tokens.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: var(--button-font-family, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif);
+      background: #FFFFFF;
+      color: #111827;
+      padding: 40px;
+      line-height: 1.5;
+    }
+
+    h1 {
+      font-size: 24px;
+      font-weight: 600;
+      margin-bottom: 32px;
+      color: #111827;
+    }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 500;
+      margin-top: 32px;
+      margin-bottom: 16px;
+      color: #374151;
+    }
+
+    .section {
+      margin-bottom: 40px;
+    }
+
+    .button-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      margin-bottom: 24px;
+    }
+
+    .button-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+
+    .label {
+      font-size: 14px;
+      font-weight: 500;
+      color: #6B7280;
+      min-width: 100px;
+    }
+
+    /* Button Base Styles */
+    button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--button-icon-gap);
+      border-radius: var(--button-radius);
+      font-weight: var(--button-font-weight);
+      font-size: var(--button-font-size-default);
+      line-height: var(--button-line-height);
+      transition: var(--button-transition);
+      cursor: pointer;
+      border: none;
+      outline: none;
+      text-decoration: none;
+    }
+
+    button:focus-visible {
+      box-shadow: var(--button-focus-ring);
+    }
+
+    /* Button Sizes */
+    button.sm {
+      height: var(--button-height-sm);
+      padding: var(--button-padding-sm);
+      font-size: var(--button-font-size-sm);
+      border-radius: var(--button-radius-sm);
+    }
+
+    button.default {
+      height: var(--button-height-default);
+      padding: var(--button-padding-default);
+    }
+
+    button.lg {
+      height: var(--button-height-lg);
+      padding: var(--button-padding-lg);
+      border-radius: var(--button-radius-lg);
+    }
+
+    /* Button Variants */
+    button.primary {
+      background: var(--button-bg);
+      color: var(--button-fg);
+    }
+
+    button.primary:hover {
+      background: var(--button-bg-hover);
+      color: var(--button-fg-hover);
+    }
+
+    button.primary:active {
+      background: var(--button-bg-active);
+    }
+
+    button.destructive {
+      background: var(--button-destructive-bg);
+      color: var(--button-destructive-fg);
+    }
+
+    button.destructive:hover {
+      background: var(--button-destructive-bg-hover);
+      color: var(--button-destructive-fg-hover);
+    }
+
+    button.destructive:active {
+      background: var(--button-destructive-bg-active);
+    }
+
+    button.outline {
+      background: var(--button-outline-bg);
+      color: var(--button-outline-fg);
+      border: 1px solid var(--button-outline-border);
+    }
+
+    button.outline:hover {
+      background: var(--button-outline-bg-hover);
+      color: var(--button-outline-fg-hover);
+      border-color: var(--button-outline-border-hover);
+    }
+
+    button.outline:active {
+      background: var(--button-outline-bg-active);
+    }
+
+    button.secondary {
+      background: var(--button-secondary-bg);
+      color: var(--button-secondary-fg);
+    }
+
+    button.secondary:hover {
+      background: var(--button-secondary-bg-hover);
+      color: var(--button-secondary-fg-hover);
+    }
+
+    button.secondary:active {
+      background: var(--button-secondary-bg-active);
+    }
+
+    button.ghost {
+      background: var(--button-ghost-bg);
+      color: var(--button-ghost-fg);
+    }
+
+    button.ghost:hover {
+      background: var(--button-ghost-bg-hover);
+      color: var(--button-ghost-fg-hover);
+    }
+
+    button.ghost:active {
+      background: var(--button-ghost-bg-active);
+    }
+
+    button.link {
+      background: var(--button-link-bg);
+      color: var(--button-link-fg);
+      text-decoration: var(--button-link-underline);
+      padding: 0;
+      height: auto;
+    }
+
+    button.link:hover {
+      color: var(--button-link-fg-hover);
+      text-decoration: var(--button-link-underline-hover);
+    }
+
+    /* Disabled State */
+    button:disabled {
+      opacity: var(--button-disabled-opacity);
+      cursor: var(--button-disabled-cursor);
+      pointer-events: none;
+    }
+
+    /* Loading State */
+    button.loading {
+      position: relative;
+      color: transparent !important;
+    }
+
+    button.loading::after {
+      content: '';
+      position: absolute;
+      width: 16px;
+      height: 16px;
+      border: 2px solid currentColor;
+      border-right-color: transparent;
+      border-radius: 50%;
+      animation: spin 0.75s linear infinite;
+    }
+
+    button.primary.loading::after {
+      border-color: var(--button-fg);
+      border-right-color: transparent;
+    }
+
+    button.destructive.loading::after {
+      border-color: var(--button-destructive-fg);
+      border-right-color: transparent;
+    }
+
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    /* Icon Button */
+    .icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .icon svg {
+      width: var(--button-icon-size-default);
+      height: var(--button-icon-size-default);
+    }
+
+    button.sm .icon svg {
+      width: var(--button-icon-size-sm);
+      height: var(--button-icon-size-sm);
+    }
+
+    button.lg .icon svg {
+      width: var(--button-icon-size-lg);
+      height: var(--button-icon-size-lg);
+    }
+  </style>
+</head>
+<body>
+  <h1>Shadcn Button Components</h1>
+
+  <div class="section">
+    <h2>Variants</h2>
+    <div class="button-group">
+      <button class="primary default">Primary</button>
+      <button class="destructive default">Destructive</button>
+      <button class="outline default">Outline</button>
+      <button class="secondary default">Secondary</button>
+      <button class="ghost default">Ghost</button>
+      <button class="link">Link</button>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Sizes</h2>
+    <div class="button-row">
+      <span class="label">Small:</span>
+      <button class="primary sm">Small</button>
+      <button class="primary default">Default</button>
+      <button class="primary lg">Large</button>
+    </div>
+    <div class="button-row">
+      <span class="label">Destructive:</span>
+      <button class="destructive sm">Small</button>
+      <button class="destructive default">Default</button>
+      <button class="destructive lg">Large</button>
+    </div>
+    <div class="button-row">
+      <span class="label">Outline:</span>
+      <button class="outline sm">Small</button>
+      <button class="outline default">Default</button>
+      <button class="outline lg">Large</button>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>States</h2>
+    <div class="button-group">
+      <button class="primary default">Default</button>
+      <button class="primary default" disabled>Disabled</button>
+      <button class="primary default loading">Loading</button>
+    </div>
+    <div class="button-group">
+      <button class="destructive default">Default</button>
+      <button class="destructive default" disabled>Disabled</button>
+      <button class="destructive default loading">Loading</button>
+    </div>
+    <div class="button-group">
+      <button class="outline default">Default</button>
+      <button class="outline default" disabled>Disabled</button>
+      <button class="outline default loading">Loading</button>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>With Icons</h2>
+    <div class="button-group">
+      <button class="primary default">
+        <span class="icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14"></path>
+            <path d="m12 5 7 7-7 7"></path>
+          </svg>
+        </span>
+        Next
+      </button>
+      <button class="outline default">
+        <span class="icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 12H5"></path>
+            <path d="m12 19-7-7 7-7"></path>
+          </svg>
+        </span>
+        Back
+      </button>
+      <button class="destructive default">
+        <span class="icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 6h18"></path>
+            <path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"></path>
+            <path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path>
+          </svg>
+        </span>
+        Delete
+      </button>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Interactive Demo</h2>
+    <p style="margin-bottom: 16px; color: #6B7280; font-size: 14px;">
+      Hover over buttons to see transitions. Click to see active state.
+    </p>
+    <div class="button-group">
+      <button class="primary default" onclick="alert('Primary clicked!')">Click Me</button>
+      <button class="outline default" onclick="alert('Outline clicked!')">Click Me</button>
+      <button class="ghost default" onclick="alert('Ghost clicked!')">Click Me</button>
+    </div>
+  </div>
+</body>
+</html>

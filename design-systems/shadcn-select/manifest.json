@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "od-design-system-project/v1",
+  "id": "shadcn-select",
+  "name": "Shadcn Select",
+  "category": "Components",
+  "description": "shadcn-ui Select component plugin for Open Design, supporting dropdown selection with 3 sizes.",
+  "source": {
+    "type": "bundled",
+    "origin": "shadcn-ui Select component converted to Open Design format"
+  },
+  "files": {
+    "design": "DESIGN.md",
+    "tokens": "tokens.css",
+    "designTokens": "design-tokens.json",
+    "components": "components.html"
+  },
+  "usage": "USAGE.md",
+  "componentsManifest": "components.manifest.json",
+  "importMode": "normalized",
+  "craft": {
+    "applies": [],
+    "suggested": [
+      "color",
+      "accessibility-baseline"
+    ],
+    "exemptions": []
+  },
+  "preview": {
+    "dir": "preview",
+    "pages": [
+      {
+        "path": "preview/select.html",
+        "role": "components",
+        "title": "Select Components"
+      }
+    ]
+  },
+  "sourceFiles": {
+    "evidence": "source/evidence.md",
+    "tokens": "source/tokens.source.json",
+    "report": "source/token-contract.report.json"
+  }
+}

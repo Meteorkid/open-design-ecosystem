@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shadcn Input Components</title>
+    <link rel="stylesheet" href="tokens.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--input-font-family);
+            padding: 24px;
+            background: #fafafa;
+        }
+
+        .demo-section {
+            margin-bottom: 32px;
+        }
+
+        .demo-section h2 {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 16px;
+            color: #111827;
+        }
+
+        .demo-row {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 16px;
+            align-items: flex-start;
+        }
+
+        .input-group {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .input-label {
+            font-size: 14px;
+            font-weight: 500;
+            color: #111827;
+        }
+
+        .input {
+            font-family: var(--input-font-family);
+            font-size: var(--input-font-size-default);
+            font-weight: var(--input-font-weight);
+            color: var(--input-text);
+            background: var(--input-bg);
+            border: 1px solid var(--input-border);
+            border-radius: var(--input-radius-default);
+            padding: var(--input-padding-default);
+            height: var(--input-height-default);
+            width: 300px;
+            transition: border-color var(--input-transition), box-shadow var(--input-transition);
+            outline: none;
+        }
+
+        .input::placeholder {
+            color: var(--input-placeholder);
+        }
+
+        .input:focus {
+            border-color: var(--input-border-focus);
+            box-shadow: var(--input-focus-ring);
+        }
+
+        .input:disabled {
+            background: var(--input-disabled-bg);
+            color: var(--input-disabled-text);
+            cursor: not-allowed;
+        }
+
+        .input.error {
+            border-color: var(--input-border-error);
+        }
+
+        /* Sizes */
+        .input.sm {
+            height: var(--input-height-sm);
+            padding: var(--input-padding-sm);
+            font-size: var(--input-font-size-sm);
+            border-radius: var(--input-radius-sm);
+        }
+
+        .input.lg {
+            height: var(--input-height-lg);
+            padding: var(--input-padding-lg);
+            font-size: var(--input-font-size-lg);
+            border-radius: var(--input-radius-lg);
+        }
+
+        .error-message {
+            font-size: 12px;
+            color: var(--input-border-error);
+        }
+    </style>
+</head>
+<body>
+    <h1>Shadcn Input Components</h1>
+
+    <div class="demo-section">
+        <h2>Sizes</h2>
+        <div class="demo-row">
+            <div class="input-group">
+                <label class="input-label">Small</label>
+                <input type="text" class="input sm" placeholder="Small input">
+            </div>
+            <div class="input-group">
+                <label class="input-label">Default</label>
+                <input type="text" class="input" placeholder="Default input">
+            </div>
+            <div class="input-group">
+                <label class="input-label">Large</label>
+                <input type="text" class="input lg" placeholder="Large input">
+            </div>
+        </div>
+    </div>
+
+    <div class="demo-section">
+        <h2>States</h2>
+        <div class="demo-row">
+            <div class="input-group">
+                <label class="input-label">Default</label>
+                <input type="text" class="input" placeholder="Enter text...">
+            </div>
+            <div class="input-group">
+                <label class="input-label">Disabled</label>
+                <input type="text" class="input" placeholder="Disabled" disabled>
+            </div>
+            <div class="input-group">
+                <label class="input-label">Error</label>
+                <input type="text" class="input error" value="Invalid input">
+                <span class="error-message">This field is required</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="demo-section">
+        <h2>Types</h2>
+        <div class="demo-row">
+            <div class="input-group">
+                <label class="input-label">Text</label>
+                <input type="text" class="input" placeholder="Text input">
+            </div>
+            <div class="input-group">
+                <label class="input-label">Email</label>
+                <input type="email" class="input" placeholder="email@example.com">
+            </div>
+            <div class="input-group">
+                <label class="input-label">Password</label>
+                <input type="password" class="input" placeholder="Enter password">
+            </div>
+        </div>
+        <div class="demo-row">
+            <div class="input-group">
+                <label class="input-label">Number</label>
+                <input type="number" class="input" placeholder="0">
+            </div>
+            <div class="input-group">
+                <label class="input-label">Search</label>
+                <input type="search" class="input" placeholder="Search...">
+            </div>
+            <div class="input-group">
+                <label class="input-label">URL</label>
+                <input type="url" class="input" placeholder="https://example.com">
+            </div>
+        </div>
+    </div>
+
+    <div class="demo-section">
+        <h2>With Icons</h2>
+        <div class="demo-row">
+            <div class="input-group">
+                <label class="input-label">Search with icon</label>
+                <div style="position: relative;">
+                    <svg style="position: absolute; left: 12px; top: 50%; transform: translateY(-50%); width: 16px; height: 16px; color: #9CA3AF;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
+                    <input type="search" class="input" style="padding-left: 36px;" placeholder="Search...">
+                </div>
+            </div>
+            <div class="input-group">
+                <label class="input-label">Email with icon</label>
+                <div style="position: relative;">
+                    <svg style="position: absolute; left: 12px; top: 50%; transform: translateY(-50%); width: 16px; height: 16px; color: #9CA3AF;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+                    <input type="email" class="input" style="padding-left: 36px;" placeholder="email@example.com">
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

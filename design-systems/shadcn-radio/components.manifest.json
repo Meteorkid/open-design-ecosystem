@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "shadcn-radio",
+  "components": [
+    {
+      "id": "radio",
+      "name": "Radio",
+      "description": "Single selection with 3 sizes",
+      "category": "Forms",
+      "variants": [
+        {
+          "id": "sm",
+          "name": "Small",
+          "description": "Small radio"
+        },
+        {
+          "id": "default",
+          "name": "Default",
+          "description": "Default radio"
+        },
+        {
+          "id": "lg",
+          "name": "Large",
+          "description": "Large radio"
+        }
+      ],
+      "states": [
+        {
+          "id": "default",
+          "name": "Default",
+          "description": "Normal appearance"
+        },
+        {
+          "id": "selected",
+          "name": "Selected",
+          "description": "Selected state"
+        },
+        {
+          "id": "focus",
+          "name": "Focus",
+          "description": "Keyboard focused state"
+        },
+        {
+          "id": "error",
+          "name": "Error",
+          "description": "Validation error state"
+        },
+        {
+          "id": "disabled",
+          "name": "Disabled",
+          "description": "Non-interactive state"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "shadcn-base",
+  "name": "Shadcn Base Tokens",
+  "description": "Shared foundation tokens for all shadcn-ui form components",
+  "category": "Tokens",
+  "files": {
+    "tokens": "tokens.css"
+  }
+}

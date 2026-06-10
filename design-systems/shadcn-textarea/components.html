@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shadcn Textarea Components</title>
+    <link rel="stylesheet" href="tokens.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--textarea-font-family);
+            padding: 24px;
+            background: #fafafa;
+        }
+
+        .demo-section {
+            margin-bottom: 32px;
+        }
+
+        .demo-section h2 {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 16px;
+            color: #111827;
+        }
+
+        .demo-row {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 16px;
+            align-items: flex-start;
+        }
+
+        .textarea-group {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .textarea-label {
+            font-size: 14px;
+            font-weight: 500;
+            color: #111827;
+        }
+
+        .textarea {
+            font-family: var(--textarea-font-family);
+            font-size: var(--textarea-font-size-default);
+            font-weight: var(--textarea-font-weight);
+            color: var(--textarea-text);
+            background: var(--textarea-bg);
+            border: 1px solid var(--textarea-border);
+            border-radius: var(--textarea-radius-default);
+            padding: var(--textarea-padding-default);
+            min-height: var(--textarea-min-height-default);
+            width: 300px;
+            resize: vertical;
+            transition: border-color var(--textarea-transition), box-shadow var(--textarea-transition);
+            outline: none;
+        }
+
+        .textarea::placeholder {
+            color: var(--textarea-placeholder);
+        }
+
+        .textarea:focus {
+            border-color: var(--textarea-border-focus);
+            box-shadow: var(--textarea-focus-ring);
+        }
+
+        .textarea:disabled {
+            background: var(--textarea-disabled-bg);
+            color: var(--textarea-disabled-text);
+            cursor: not-allowed;
+        }
+
+        .textarea.error {
+            border-color: var(--textarea-border-error);
+        }
+
+        /* Sizes */
+        .textarea.sm {
+            min-height: var(--textarea-min-height-sm);
+            padding: var(--textarea-padding-sm);
+            font-size: var(--textarea-font-size-sm);
+            border-radius: var(--textarea-radius-sm);
+        }
+
+        .textarea.lg {
+            min-height: var(--textarea-min-height-lg);
+            padding: var(--textarea-padding-lg);
+            font-size: var(--textarea-font-size-lg);
+            border-radius: var(--textarea-radius-lg);
+        }
+
+        .error-message {
+            font-size: 12px;
+            color: var(--textarea-border-error);
+        }
+
+        .char-count {
+            font-size: 12px;
+            color: #9CA3AF;
+        }
+    </style>
+</head>
+<body>
+    <h1>Shadcn Textarea Components</h1>
+
+    <div class="demo-section">
+        <h2>Sizes</h2>
+        <div class="demo-row">
+            <div class="textarea-group">
+                <label class="textarea-label">Small</label>
+                <textarea class="textarea sm" placeholder="Small textarea"></textarea>
+            </div>
+            <div class="textarea-group">
+                <label class="textarea-label">Default</label>
+                <textarea class="textarea" placeholder="Default textarea"></textarea>
+            </div>
+            <div class="textarea-group">
+                <label class="textarea-label">Large</label>
+                <textarea class="textarea lg" placeholder="Large textarea"></textarea>
+            </div>
+        </div>
+    </div>
+
+    <div class="demo-section">
+        <h2>States</h2>
+        <div class="demo-row">
+            <div class="textarea-group">
+                <label class="textarea-label">Default</label>
+                <textarea class="textarea" placeholder="Enter text..."></textarea>
+            </div>
+            <div class="textarea-group">
+                <label class="textarea-label">Disabled</label>
+                <textarea class="textarea" placeholder="Disabled" disabled></textarea>
+            </div>
+            <div class="textarea-group">
+                <label class="textarea-label">Error</label>
+                <textarea class="textarea error" placeholder="Invalid input">This content is invalid.</textarea>
+                <span class="error-message">This field is required</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="demo-section">
+        <h2>With Character Count</h2>
+        <div class="demo-row">
+            <div class="textarea-group">
+                <label class="textarea-label">Bio (max 500 chars)</label>
+                <textarea class="textarea" placeholder="Tell us about yourself..." maxlength="500"></textarea>
+                <span class="char-count">0 / 500</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

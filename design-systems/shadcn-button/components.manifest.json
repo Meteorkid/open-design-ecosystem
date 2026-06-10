@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 1,
+  "brandId": "shadcn-button",
+  "source": {
+    "componentsHtml": "components.html",
+    "tokensCss": "tokens.css"
+  },
+  "fixture": {
+    "title": "shadcn-button — reference components",
+    "description": "Reference fixture for design-systems/shadcn-button. Every visible value comes from tokens.css; the page follows shadcn's rules — pure white canvas, slate-900 body text, black reserved for the decisive CTA, 1px borders, 6px default radius, focus rings with 2px offset, Geist Sans with restrained tracking.",
+    "styleBlockCount": 1,
+    "selectorCount": 45,
+    "classCount": 12,
+    "elementCount": 15
+  },
+  "tokens": {
+    "declared": [
+      "--button-bg",
+      "--button-bg-hover",
+      "--button-bg-active",
+      "--button-fg",
+      "--button-fg-hover",
+      "--button-destructive-bg",
+      "--button-destructive-bg-hover",
+      "--button-destructive-bg-active",
+      "--button-destructive-fg",
+      "--button-destructive-fg-hover",
+      "--button-outline-bg",
+      "--button-outline-bg-hover",
+      "--button-outline-bg-active",
+      "--button-outline-fg",
+      "--button-outline-fg-hover",
+      "--button-outline-border",
+      "--button-outline-border-hover",
+      "--button-secondary-bg",
+      "--button-secondary-bg-hover",
+      "--button-secondary-bg-active",
+      "--button-secondary-fg",
+      "--button-secondary-fg-hover",
+      "--button-ghost-bg",
+      "--button-ghost-bg-hover",
+      "--button-ghost-bg-active",
+      "--button-ghost-fg",
+      "--button-ghost-fg-hover",
+      "--button-link-bg",
+      "--button-link-bg-hover",
+      "--button-link-bg-active",
+      "--button-link-fg",
+      "--button-link-fg-hover",
+      "--button-link-underline",
+      "--button-link-underline-hover",
+      "--button-border",
+      "--button-border-hover",
+      "--button-border-focus",
+      "--button-radius",
+      "--button-radius-sm",
+      "--button-radius-lg",
+      "--button-height-sm",
+      "--button-height-default",
+      "--button-height-lg",
+      "--button-padding-sm",
+      "--button-padding-default",
+      "--button-padding-lg",
+      "--button-font-size-sm",
+      "--button-font-size-default",
+      "--button-font-size-lg",
+      "--button-font-weight",
+      "--button-line-height",
+      "--button-focus-ring",
+      "--button-focus-offset",
+      "--button-transition",
+      "--button-disabled-opacity",
+      "--button-disabled-cursor",
+      "--button-shadow-sm",
+      "--button-shadow-default",
+      "--button-shadow-lg",
+      "--button-icon-size-sm",
+      "--button-icon-size-default",
+      "--button-icon-size-lg",
+      "--button-icon-gap"
+    ],
+    "referenced": [
+      "--button-bg",
+      "--button-bg-hover",
+      "--button-bg-active",
+      "--button-fg",
+      "--button-fg-hover",
+      "--button-destructive-bg",
+      "--button-destructive-bg-hover",
+      "--button-destructive-bg-active",
+      "--button-destructive-fg",
+      "--button-destructive-fg-hover",
+      "--button-outline-bg",
+      "--button-outline-bg-hover",
+      "--button-outline-bg-active",
+      "--button-outline-fg",
+      "--button-outline-fg-hover",
+      "--button-outline-border",
+      "--button-outline-border-hover",
+      "--button-secondary-bg",
+      "--button-secondary-bg-hover",
+      "--button-secondary-bg-active",
+      "--button-secondary-fg",
+      "--button-secondary-fg-hover",
+      "--button-ghost-bg",
+      "--button-ghost-bg-hover",
+      "--button-ghost-bg-active",
+      "--button-ghost-fg",
+      "--button-ghost-fg-hover",
+      "--button-link-bg",
+      "--button-link-bg-hover",
+      "--button-link-bg-active",
+      "--button-link-fg",
+      "--button-link-fg-hover",
+      "--button-link-underline",
+      "--button-link-underline-hover",
+      "--button-border",
+      "--button-border-hover",
+      "--button-border-focus",
+      "--button-radius",
+      "--button-radius-sm",
+      "--button-radius-lg",
+      "--button-height-sm",
+      "--button-height-default",
+      "--button-height-lg",
+      "--button-padding-sm",
+      "--button-padding-default",
+      "--button-padding-lg",
+      "--button-font-size-sm",
+      "--button-font-size-default",
+      "--button-font-size-lg",
+      "--button-font-weight",
+      "--button-line-height",
+      "--button-focus-ring",
+      "--button-focus-offset",
+      "--button-transition",
+      "--button-disabled-opacity",
+      "--button-disabled-cursor",
+      "--button-shadow-sm",
+      "--button-shadow-default",
+      "--button-shadow-lg",
+      "--button-icon-size-sm",
+      "--button-icon-size-default",
+      "--button-icon-size-lg",
+      "--button-icon-gap"
+    ]
+  },
+  "components": [
+    {
+      "id": "button",
+      "name": "Button",
+      "description": "Interactive button component with multiple variants and sizes",
+      "variants": [
+        {
+          "id": "primary",
+          "name": "Primary",
+          "description": "Default button style with dark background",
+          "tokens": ["--button-bg", "--button-fg"]
+        },
+        {
+          "id": "destructive",
+          "name": "Destructive",
+          "description": "Red button for dangerous actions",
+          "tokens": ["--button-destructive-bg", "--button-destructive-fg"]
+        },
+        {
+          "id": "outline",
+          "name": "Outline",
+          "description": "Button with border and transparent background",
+          "tokens": ["--button-outline-bg", "--button-outline-fg", "--button-outline-border"]
+        },
+        {
+          "id": "secondary",
+          "name": "Secondary",
+          "description": "Light gray button for secondary actions",
+          "tokens": ["--button-secondary-bg", "--button-secondary-fg"]
+        },
+        {
+          "id": "ghost",
+          "name": "Ghost",
+          "description": "Transparent button that appears on hover",
+          "tokens": ["--button-ghost-bg", "--button-ghost-fg"]
+        },
+        {
+          "id": "link",
+          "name": "Link",
+          "description": "Button styled as a text link",
+          "tokens": ["--button-link-bg", "--button-link-fg", "--button-link-underline"]
+        }
+      ],
+      "sizes": [
+        {
+          "id": "sm",
+          "name": "Small",
+          "height": "32px",
+          "tokens": ["--button-height-sm", "--button-padding-sm", "--button-font-size-sm"]
+        },
+        {
+          "id": "default",
+          "name": "Default",
+          "height": "40px",
+          "tokens": ["--button-height-default", "--button-padding-default", "--button-font-size-default"]
+        },
+        {
+          "id": "lg",
+          "name": "Large",
+          "height": "48px",
+          "tokens": ["--button-height-lg", "--button-padding-lg", "--button-font-size-lg"]
+        }
+      ],
+      "states": [
+        {
+          "id": "default",
+          "name": "Default",
+          "description": "Normal appearance"
+        },
+        {
+          "id": "hover",
+          "name": "Hover",
+          "description": "Mouse hover state"
+        },
+        {
+          "id": "active",
+          "name": "Active",
+          "description": "Pressed/clicked state"
+        },
+        {
+          "id": "disabled",
+          "name": "Disabled",
+          "description": "Non-interactive state"
+        },
+        {
+          "id": "loading",
+          "name": "Loading",
+          "description": "Processing state with spinner"
+        }
+      ],
+      "tokens": [
+        "--button-bg",
+        "--button-bg-hover",
+        "--button-bg-active",
+        "--button-fg",
+        "--button-fg-hover",
+        "--button-border",
+        "--button-border-hover",
+        "--button-border-focus",
+        "--button-radius",
+        "--button-height-default",
+        "--button-padding-default",
+        "--button-font-size-default",
+        "--button-font-weight",
+        "--button-transition",
+        "--button-focus-ring",
+        "--button-disabled-opacity"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "od-design-system-project/v1",
+  "id": "shadcn-button",
+  "name": "Shadcn Button",
+  "category": "Components",
+  "description": "shadcn-ui Button component plugin for Open Design, supporting 6 variants (default, destructive, outline, secondary, ghost, link) with 3 sizes.",
+  "source": {
+    "type": "bundled",
+    "origin": "shadcn-ui Button component converted to Open Design format"
+  },
+  "files": {
+    "design": "DESIGN.md",
+    "tokens": "tokens.css",
+    "designTokens": "design-tokens.json",
+    "components": "components.html"
+  },
+  "usage": "USAGE.md",
+  "componentsManifest": "components.manifest.json",
+  "importMode": "normalized",
+  "craft": {
+    "applies": [],
+    "suggested": [
+      "color",
+      "accessibility-baseline"
+    ],
+    "exemptions": []
+  },
+  "preview": {
+    "dir": "preview",
+    "pages": [
+      {
+        "path": "preview/button.html",
+        "role": "components",
+        "title": "Button Components"
+      }
+    ]
+  },
+  "sourceFiles": {
+    "evidence": "source/evidence.md",
+    "tokens": "source/tokens.source.json",
+    "report": "source/token-contract.report.json"
+  }
+}

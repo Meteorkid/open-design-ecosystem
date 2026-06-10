@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "shadcn-select",
+  "components": [
+    {
+      "id": "select",
+      "name": "Select",
+      "description": "Dropdown selection with 3 sizes",
+      "category": "Forms",
+      "variants": [
+        {
+          "id": "sm",
+          "name": "Small",
+          "description": "Small select"
+        },
+        {
+          "id": "default",
+          "name": "Default",
+          "description": "Default select"
+        },
+        {
+          "id": "lg",
+          "name": "Large",
+          "description": "Large select"
+        }
+      ],
+      "states": [
+        {
+          "id": "default",
+          "name": "Default",
+          "description": "Normal appearance"
+        },
+        {
+          "id": "focus",
+          "name": "Focus",
+          "description": "Keyboard focused state"
+        },
+        {
+          "id": "error",
+          "name": "Error",
+          "description": "Validation error state"
+        },
+        {
+          "id": "disabled",
+          "name": "Disabled",
+          "description": "Non-interactive state"
+        }
+      ]
+    }
+  ]
+}

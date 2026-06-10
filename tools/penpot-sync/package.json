@@ -1,0 +1,28 @@
+{
+  "name": "open-design-penpot-sync",
+  "version": "1.0.0",
+  "description": "Penpot bidirectional sync tool for Open Design",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "penpot-sync": "./cli.js"
+  },
+  "scripts": {
+    "sync": "node cli.js sync",
+    "export": "node cli.js export",
+    "import": "node cli.js import",
+    "status": "node cli.js status",
+    "init": "node cli.js init"
+  },
+  "dependencies": {
+    "commander": "^12.1.0"
+  },
+  "keywords": [
+    "open-design",
+    "penpot",
+    "sync",
+    "design-system"
+  ],
+  "author": "",
+  "license": "MIT"
+}

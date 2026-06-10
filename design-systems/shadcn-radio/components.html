@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shadcn Radio Components</title>
+    <link rel="stylesheet" href="tokens.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--radio-font-family);
+            padding: 24px;
+            background: #fafafa;
+        }
+
+        .demo-section {
+            margin-bottom: 32px;
+        }
+
+        .demo-section h2 {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 16px;
+            color: #111827;
+        }
+
+        .demo-row {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 16px;
+            align-items: center;
+        }
+
+        .radio-group {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .radio {
+            appearance: none;
+            width: var(--radio-size-default);
+            height: var(--radio-size-default);
+            border: 1px solid var(--radio-border);
+            border-radius: var(--radio-radius-default);
+            background: var(--radio-bg);
+            cursor: pointer;
+            transition: all var(--radio-transition);
+            position: relative;
+        }
+
+        .radio:focus {
+            box-shadow: var(--radio-focus-ring);
+        }
+
+        .radio:checked {
+            background: var(--radio-selected-bg);
+            border-color: var(--radio-selected-border);
+        }
+
+        .radio:checked::after {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--radio-inner);
+        }
+
+        .radio:disabled {
+            background: var(--radio-disabled-bg);
+            border-color: var(--radio-disabled-border);
+            cursor: not-allowed;
+        }
+
+        .radio:disabled:checked::after {
+            background: var(--radio-disabled-inner);
+        }
+
+        .radio.error {
+            border-color: var(--radio-border-error);
+        }
+
+        /* Sizes */
+        .radio.sm {
+            width: var(--radio-size-sm);
+            height: var(--radio-size-sm);
+        }
+
+        .radio.sm:checked::after {
+            width: 6px;
+            height: 6px;
+        }
+
+        .radio.lg {
+            width: var(--radio-size-lg);
+            height: var(--radio-size-lg);
+        }
+
+        .radio.lg:checked::after {
+            width: 10px;
+            height: 10px;
+        }
+
+        .radio-label {
+            font-size: var(--radio-font-size-default);
+            font-weight: var(--radio-font-weight);
+            cursor: pointer;
+        }
+
+        .radio-label.disabled {
+            color: var(--radio-disabled-inner);
+            cursor: not-allowed;
+        }
+
+        .error-message {
+            font-size: 12px;
+            color: var(--radio-border-error);
+        }
+
+        .radio-fieldset {
+            border: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .radio-legend {
+            font-size: 14px;
+            font-weight: 500;
+            color: #111827;
+            margin-bottom: 12px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Shadcn Radio Components</h1>
+
+    <div class="demo-section">
+        <h2>Sizes</h2>
+        <div class="demo-row">
+            <div class="radio-group">
+                <input type="radio" class="radio sm" name="size" id="sm-radio">
+                <label class="radio-label" for="sm-radio">Small</label>
+            </div>
+            <div class="radio-group">
+                <input type="radio" class="radio" name="size" id="default-radio">
+                <label class="radio-label" for="default-radio">Default</label>
+            </div>
+            <div class="radio-group">
+                <input type="radio" class="radio lg" name="size" id="lg-radio">
+                <label class="radio-label" for="lg-radio">Large</label>
+            </div>
+        </div>
+    </div>
+
+    <div class="demo-section">
+        <h2>States</h2>
+        <div class="demo-row">
+            <div class="radio-group">
+                <input type="radio" class="radio" name="state" id="unselected">
+                <label class="radio-label" for="unselected">Unselected</label>
+            </div>
+            <div class="radio-group">
+                <input type="radio" class="radio" name="state" id="selected" checked>
+                <label class="radio-label" for="selected">Selected</label>
+            </div>
+            <div class="radio-group">
+                <input type="radio" class="radio" name="state-disabled" id="disabled" disabled>
+                <label class="radio-label disabled" for="disabled">Disabled</label>
+            </div>
+            <div class="radio-group">
+                <input type="radio" class="radio error" name="state-error" id="error">
+                <label class="radio-label" for="error">Error</label>
+            </div>
+        </div>
+    </div>
+
+    <div class="demo-section">
+        <h2>Radio Group</h2>
+        <fieldset class="radio-fieldset">
+            <legend class="radio-legend">Select a plan</legend>
+            <div class="demo-row" style="flex-direction: column; align-items: flex-start;">
+                <div class="radio-group">
+                    <input type="radio" class="radio" name="plan" id="free" checked>
+                    <label class="radio-label" for="free">Free - $0/month</label>
+                </div>
+                <div class="radio-group">
+                    <input type="radio" class="radio" name="plan" id="pro">
+                    <label class="radio-label" for="pro">Pro - $9/month</label>
+                </div>
+                <div class="radio-group">
+                    <input type="radio" class="radio" name="plan" id="enterprise">
+                    <label class="radio-label" for="enterprise">Enterprise - $29/month</label>
+                </div>
+            </div>
+        </fieldset>
+    </div>
+</body>
+</html>

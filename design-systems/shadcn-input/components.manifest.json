@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "shadcn-input",
+  "components": [
+    {
+      "id": "input",
+      "name": "Input",
+      "description": "Text input field with multiple types and sizes",
+      "category": "Forms",
+      "variants": [
+        {
+          "id": "sm",
+          "name": "Small",
+          "description": "Small input field"
+        },
+        {
+          "id": "default",
+          "name": "Default",
+          "description": "Default input field"
+        },
+        {
+          "id": "lg",
+          "name": "Large",
+          "description": "Large input field"
+        }
+      ],
+      "states": [
+        {
+          "id": "default",
+          "name": "Default",
+          "description": "Normal appearance"
+        },
+        {
+          "id": "focus",
+          "name": "Focus",
+          "description": "Keyboard focused state"
+        },
+        {
+          "id": "error",
+          "name": "Error",
+          "description": "Validation error state"
+        },
+        {
+          "id": "disabled",
+          "name": "Disabled",
+          "description": "Non-interactive state"
+        }
+      ],
+      "types": [
+        {
+          "id": "text",
+          "name": "Text",
+          "description": "Default text input"
+        },
+        {
+          "id": "email",
+          "name": "Email",
+          "description": "Email address input"
+        },
+        {
+          "id": "password",
+          "name": "Password",
+          "description": "Password input with masked display"
+        },
+        {
+          "id": "number",
+          "name": "Number",
+          "description": "Numeric value input"
+        },
+        {
+          "id": "search",
+          "name": "Search",
+          "description": "Search query input"
+        },
+        {
+          "id": "tel",
+          "name": "Telephone",
+          "description": "Phone number input"
+        },
+        {
+          "id": "url",
+          "name": "URL",
+          "description": "Web address input"
+        }
+      ]
+    }
+  ]
+}

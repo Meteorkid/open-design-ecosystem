@@ -1,0 +1,28 @@
+{
+  "penpot": {
+    "baseUrl": "http://localhost:9001",
+    "apiKey": "your-api-key",
+    "fileId": "your-file-id",
+    "projectId": "your-project-id"
+  },
+  "sync": {
+    "sourceDir": "./design-systems",
+    "outputDir": "./exported",
+    "stateFile": "./state/sync-state.json",
+    "autoSync": false,
+    "watchInterval": 5000
+  },
+  "mapping": {
+    "shadcn-button": "button-component-id",
+    "shadcn-input": "input-component-id",
+    "shadcn-textarea": "textarea-component-id",
+    "shadcn-select": "select-component-id",
+    "shadcn-checkbox": "checkbox-component-id",
+    "shadcn-radio": "radio-component-id"
+  },
+  "export": {
+    "format": "svg",
+    "includeTokens": true,
+    "includeManifest": true
+  }
+}

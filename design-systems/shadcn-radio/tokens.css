@@ -1,0 +1,37 @@
+/* Shadcn Radio Design Tokens — aliases shadcn-base */
+@import url('../shadcn-base/tokens.css');
+
+:root {
+  /* Radio Colors → base tokens */
+  --radio-bg: var(--od-bg);
+  --radio-border: var(--od-border);
+  --radio-selected-bg: var(--od-accent);
+  --radio-selected-border: var(--od-accent);
+  --radio-inner: var(--od-accent-on);
+  --radio-border-focus: var(--od-focus);
+  --radio-border-error: var(--od-danger);
+  --radio-disabled-bg: var(--od-disabled-bg);
+  --radio-disabled-border: var(--od-border);
+  --radio-disabled-inner: var(--od-text-muted);
+
+  /* Radio Typography → base tokens */
+  --radio-font-family: var(--od-font-family);
+  --radio-font-size-sm: var(--od-font-size-sm);
+  --radio-font-size-default: var(--od-font-size-base);
+  --radio-font-size-lg: var(--od-font-size-base);
+  --radio-font-weight: var(--od-font-weight-normal);
+
+  /* Radio Sizing → base tokens */
+  --radio-size-sm: 16px;
+  --radio-size-default: 20px;
+  --radio-size-lg: 24px;
+
+  /* Radio Border Radius → base tokens */
+  --radio-radius-sm: 50%;
+  --radio-radius-default: 50%;
+  --radio-radius-lg: 50%;
+
+  /* Radio Motion → base tokens */
+  --radio-transition: var(--od-transition);
+  --radio-focus-ring: var(--od-focus-ring);
+}

@@ -1,0 +1,40 @@
+/* Shadcn Input Design Tokens — aliases shadcn-base */
+@import url('../shadcn-base/tokens.css');
+
+:root {
+  /* Input Colors → base tokens */
+  --input-bg: var(--od-bg);
+  --input-border: var(--od-border);
+  --input-border-focus: var(--od-focus);
+  --input-border-error: var(--od-danger);
+  --input-text: var(--od-text);
+  --input-placeholder: var(--od-text-muted);
+  --input-disabled-bg: var(--od-disabled-bg);
+  --input-disabled-text: var(--od-disabled-text);
+
+  /* Input Typography → base tokens */
+  --input-font-family: var(--od-font-family);
+  --input-font-size-sm: var(--od-font-size-sm);
+  --input-font-size-default: var(--od-font-size-base);
+  --input-font-size-lg: var(--od-font-size-base);
+  --input-font-weight: var(--od-font-weight-normal);
+
+  /* Input Spacing → base tokens */
+  --input-padding-sm: var(--od-space-2) var(--od-space-3);
+  --input-padding-default: var(--od-space-2) var(--od-space-4);
+  --input-padding-lg: var(--od-space-3) var(--od-space-4);
+
+  /* Input Sizing → base tokens */
+  --input-height-sm: var(--od-height-sm);
+  --input-height-default: var(--od-height-default);
+  --input-height-lg: var(--od-height-lg);
+
+  /* Input Border Radius → base tokens */
+  --input-radius-sm: var(--od-radius-sm);
+  --input-radius-default: var(--od-radius-md);
+  --input-radius-lg: var(--od-radius-md);
+
+  /* Input Motion → base tokens */
+  --input-transition: var(--od-transition);
+  --input-focus-ring: var(--od-focus-ring);
+}

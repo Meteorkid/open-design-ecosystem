@@ -1,0 +1,175 @@
+{
+  "schemaVersion": "od-design-tokens/v1",
+  "id": "shadcn-button-tokens",
+  "name": "Shadcn Button Design Tokens",
+  "description": "Design tokens for shadcn-ui Button component",
+  "color": {
+    "button": {
+      "primary": {
+        "background": {
+          "default": "#000000",
+          "hover": "#1a1a1a",
+          "active": "#333333",
+          "disabled": "#000000"
+        },
+        "foreground": {
+          "default": "#FFFFFF",
+          "hover": "#FFFFFF",
+          "active": "#FFFFFF",
+          "disabled": "#FFFFFF"
+        }
+      },
+      "destructive": {
+        "background": {
+          "default": "#DC2626",
+          "hover": "#B91C1C",
+          "active": "#991B1B",
+          "disabled": "#DC2626"
+        },
+        "foreground": {
+          "default": "#FFFFFF",
+          "hover": "#FFFFFF",
+          "active": "#FFFFFF",
+          "disabled": "#FFFFFF"
+        }
+      },
+      "outline": {
+        "background": {
+          "default": "transparent",
+          "hover": "#F3F4F6",
+          "active": "#E5E7EB",
+          "disabled": "transparent"
+        },
+        "foreground": {
+          "default": "#000000",
+          "hover": "#000000",
+          "active": "#000000",
+          "disabled": "#9CA3AF"
+        },
+        "border": {
+          "default": "#E5E7EB",
+          "hover": "#D1D5DB",
+          "active": "#D1D5DB",
+          "disabled": "#E5E7EB"
+        }
+      },
+      "secondary": {
+        "background": {
+          "default": "#F3F4F6",
+          "hover": "#E5E7EB",
+          "active": "#D1D5DB",
+          "disabled": "#F3F4F6"
+        },
+        "foreground": {
+          "default": "#111827",
+          "hover": "#111827",
+          "active": "#111827",
+          "disabled": "#9CA3AF"
+        }
+      },
+      "ghost": {
+        "background": {
+          "default": "transparent",
+          "hover": "#F3F4F6",
+          "active": "#E5E7EB",
+          "disabled": "transparent"
+        },
+        "foreground": {
+          "default": "#000000",
+          "hover": "#000000",
+          "active": "#000000",
+          "disabled": "#9CA3AF"
+        }
+      },
+      "link": {
+        "background": {
+          "default": "transparent",
+          "hover": "transparent",
+          "active": "transparent",
+          "disabled": "transparent"
+        },
+        "foreground": {
+          "default": "#000000",
+          "hover": "#1a1a1a",
+          "active": "#333333",
+          "disabled": "#9CA3AF"
+        }
+      }
+    },
+    "focus": {
+      "ring": "#3B82F6",
+      "ringOffset": "#FFFFFF"
+    }
+  },
+  "spacing": {
+    "button": {
+      "sm": {
+        "paddingHorizontal": "12px",
+        "paddingVertical": "8px"
+      },
+      "default": {
+        "paddingHorizontal": "16px",
+        "paddingVertical": "8px"
+      },
+      "lg": {
+        "paddingHorizontal": "24px",
+        "paddingVertical": "12px"
+      }
+    }
+  },
+  "borderRadius": {
+    "button": {
+      "sm": "4px",
+      "default": "6px",
+      "lg": "8px"
+    }
+  },
+  "fontSize": {
+    "button": {
+      "sm": "14px",
+      "default": "16px",
+      "lg": "16px"
+    }
+  },
+  "fontWeight": {
+    "button": {
+      "default": "500",
+      "medium": "500",
+      "semibold": "600"
+    }
+  },
+  "lineHeight": {
+    "button": {
+      "default": "1.5"
+    }
+  },
+  "height": {
+    "button": {
+      "sm": "32px",
+      "default": "40px",
+      "lg": "48px"
+    }
+  },
+  "transition": {
+    "button": {
+      "default": "all 150ms ease-in-out",
+      "fast": "all 100ms ease-in-out",
+      "slow": "all 200ms ease-in-out"
+    }
+  },
+  "shadow": {
+    "button": {
+      "sm": "0 1px 2px 0 rgba(0, 0, 0, 0.05)",
+      "default": "0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1)",
+      "lg": "0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1)"
+    }
+  },
+  "icon": {
+    "button": {
+      "sm": "14px",
+      "default": "16px",
+      "lg": "16px",
+      "gap": "8px"
+    }
+  }
+}

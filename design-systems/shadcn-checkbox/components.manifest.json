@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "shadcn-checkbox",
+  "components": [
+    {
+      "id": "checkbox",
+      "name": "Checkbox",
+      "description": "Multiple selection with 3 sizes",
+      "category": "Forms",
+      "variants": [
+        {
+          "id": "sm",
+          "name": "Small",
+          "description": "Small checkbox"
+        },
+        {
+          "id": "default",
+          "name": "Default",
+          "description": "Default checkbox"
+        },
+        {
+          "id": "lg",
+          "name": "Large",
+          "description": "Large checkbox"
+        }
+      ],
+      "states": [
+        {
+          "id": "default",
+          "name": "Default",
+          "description": "Normal appearance"
+        },
+        {
+          "id": "checked",
+          "name": "Checked",
+          "description": "Selected state"
+        },
+        {
+          "id": "indeterminate",
+          "name": "Indeterminate",
+          "description": "Partial selection"
+        },
+        {
+          "id": "focus",
+          "name": "Focus",
+          "description": "Keyboard focused state"
+        },
+        {
+          "id": "error",
+          "name": "Error",
+          "description": "Validation error state"
+        },
+        {
+          "id": "disabled",
+          "name": "Disabled",
+          "description": "Non-interactive state"
+        }
+      ]
+    }
+  ]
+}

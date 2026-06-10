@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "od-design-tokens/v1",
+  "id": "shadcn-radio-tokens",
+  "name": "Shadcn Radio Design Tokens",
+  "description": "Design tokens for shadcn-ui Radio component",
+  "radio": {
+    "colors": {
+      "bg": "#FFFFFF",
+      "border": "#E5E7EB",
+      "selectedBg": "#000000",
+      "selectedBorder": "#000000",
+      "inner": "#FFFFFF",
+      "borderFocus": "#3B82F6",
+      "borderError": "#DC2626",
+      "disabledBg": "#F3F4F6",
+      "disabledBorder": "#E5E7EB",
+      "disabledInner": "#9CA3AF"
+    },
+    "typography": {
+      "fontFamily": "'Geist', system-ui, sans-serif",
+      "fontSize": {
+        "sm": "14px",
+        "default": "16px",
+        "lg": "16px"
+      },
+      "fontWeight": 400
+    },
+    "sizing": {
+      "size": {
+        "sm": "16px",
+        "default": "20px",
+        "lg": "24px"
+      }
+    },
+    "borderRadius": {
+      "sm": "50%",
+      "default": "50%",
+      "lg": "50%"
+    },
+    "transitions": {
+      "default": "150ms ease-in-out"
+    },
+    "focusRing": "0 0 0 2px rgba(59, 130, 246, 0.2)"
+  }
+}

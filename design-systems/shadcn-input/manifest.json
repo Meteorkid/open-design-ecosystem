@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "od-design-system-project/v1",
+  "id": "shadcn-input",
+  "name": "Shadcn Input",
+  "category": "Components",
+  "description": "shadcn-ui Input component plugin for Open Design, supporting text, email, password, number, search, tel, url types with 3 sizes.",
+  "source": {
+    "type": "bundled",
+    "origin": "shadcn-ui Input component converted to Open Design format"
+  },
+  "files": {
+    "design": "DESIGN.md",
+    "tokens": "tokens.css",
+    "designTokens": "design-tokens.json",
+    "components": "components.html"
+  },
+  "usage": "USAGE.md",
+  "componentsManifest": "components.manifest.json",
+  "importMode": "normalized",
+  "craft": {
+    "applies": [],
+    "suggested": [
+      "color",
+      "accessibility-baseline"
+    ],
+    "exemptions": []
+  },
+  "preview": {
+    "dir": "preview",
+    "pages": [
+      {
+        "path": "preview/input.html",
+        "role": "components",
+        "title": "Input Components"
+      }
+    ]
+  },
+  "sourceFiles": {
+    "evidence": "source/evidence.md",
+    "tokens": "source/tokens.source.json",
+    "report": "source/token-contract.report.json"
+  }
+}

@@ -1,0 +1,38 @@
+/* Shadcn Checkbox Design Tokens — aliases shadcn-base */
+@import url('../shadcn-base/tokens.css');
+
+:root {
+  /* Checkbox Colors → base tokens */
+  --checkbox-bg: var(--od-bg);
+  --checkbox-border: var(--od-border);
+  --checkbox-checked-bg: var(--od-accent);
+  --checkbox-checked-border: var(--od-accent);
+  --checkbox-checkmark: var(--od-accent-on);
+  --checkbox-border-focus: var(--od-focus);
+  --checkbox-border-error: var(--od-danger);
+  --checkbox-disabled-bg: var(--od-disabled-bg);
+  --checkbox-disabled-border: var(--od-border);
+  --checkbox-disabled-checkmark: var(--od-text-muted);
+  --checkbox-text: var(--od-text);
+
+  /* Checkbox Typography → base tokens */
+  --checkbox-font-family: var(--od-font-family);
+  --checkbox-font-size-sm: var(--od-font-size-sm);
+  --checkbox-font-size-default: var(--od-font-size-base);
+  --checkbox-font-size-lg: var(--od-font-size-base);
+  --checkbox-font-weight: var(--od-font-weight-normal);
+
+  /* Checkbox Sizing → base tokens */
+  --checkbox-size-sm: 16px;
+  --checkbox-size-default: 20px;
+  --checkbox-size-lg: 24px;
+
+  /* Checkbox Border Radius → base tokens */
+  --checkbox-radius-sm: 4px;
+  --checkbox-radius-default: 4px;
+  --checkbox-radius-lg: 6px;
+
+  /* Checkbox Motion → base tokens */
+  --checkbox-transition: var(--od-transition);
+  --checkbox-focus-ring: var(--od-focus-ring);
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "od-design-tokens/v1",
+  "id": "shadcn-checkbox-tokens",
+  "name": "Shadcn Checkbox Design Tokens",
+  "description": "Design tokens for shadcn-ui Checkbox component",
+  "checkbox": {
+    "colors": {
+      "bg": "#FFFFFF",
+      "border": "#E5E7EB",
+      "checkedBg": "#000000",
+      "checkedBorder": "#000000",
+      "checkmark": "#FFFFFF",
+      "borderFocus": "#3B82F6",
+      "borderError": "#DC2626",
+      "disabledBg": "#F3F4F6",
+      "disabledBorder": "#E5E7EB",
+      "disabledCheckmark": "#9CA3AF",
+      "text": "#111827"
+    },
+    "typography": {
+      "fontFamily": "'Geist', system-ui, sans-serif",
+      "fontSize": {
+        "sm": "14px",
+        "default": "16px",
+        "lg": "16px"
+      },
+      "fontWeight": 400
+    },
+    "sizing": {
+      "size": {
+        "sm": "16px",
+        "default": "20px",
+        "lg": "24px"
+      }
+    },
+    "borderRadius": {
+      "sm": "4px",
+      "default": "4px",
+      "lg": "6px"
+    },
+    "transitions": {
+      "default": "150ms ease-in-out"
+    },
+    "focusRing": "0 0 0 2px rgba(59, 130, 246, 0.2)"
+  }
+}

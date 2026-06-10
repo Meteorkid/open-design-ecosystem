@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "od-design-system-project/v1",
+  "id": "shadcn-checkbox",
+  "name": "Shadcn Checkbox",
+  "category": "Components",
+  "description": "shadcn-ui Checkbox component plugin for Open Design, supporting multiple selection with 3 sizes.",
+  "source": {
+    "type": "bundled",
+    "origin": "shadcn-ui Checkbox component converted to Open Design format"
+  },
+  "files": {
+    "design": "DESIGN.md",
+    "tokens": "tokens.css",
+    "designTokens": "design-tokens.json",
+    "components": "components.html"
+  },
+  "usage": "USAGE.md",
+  "componentsManifest": "components.manifest.json",
+  "importMode": "normalized",
+  "craft": {
+    "applies": [],
+    "suggested": [
+      "color",
+      "accessibility-baseline"
+    ],
+    "exemptions": []
+  },
+  "preview": {
+    "dir": "preview",
+    "pages": [
+      {
+        "path": "preview/checkbox.html",
+        "role": "components",
+        "title": "Checkbox Components"
+      }
+    ]
+  },
+  "sourceFiles": {
+    "evidence": "source/evidence.md",
+    "tokens": "source/tokens.source.json",
+    "report": "source/token-contract.report.json"
+  }
+}

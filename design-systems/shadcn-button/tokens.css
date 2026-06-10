@@ -1,0 +1,158 @@
+/* Shadcn Button Tokens */
+/* Generated from shadcn-ui Button component */
+
+:root {
+  /* Button Colors - Default Variant */
+  --button-bg: #000000;
+  --button-bg-hover: #1a1a1a;
+  --button-bg-active: #333333;
+  --button-fg: #FFFFFF;
+  --button-fg-hover: #FFFFFF;
+
+  /* Button Colors - Destructive Variant */
+  --button-destructive-bg: #DC2626;
+  --button-destructive-bg-hover: #B91C1C;
+  --button-destructive-bg-active: #991B1B;
+  --button-destructive-fg: #FFFFFF;
+  --button-destructive-fg-hover: #FFFFFF;
+
+  /* Button Colors - Outline Variant */
+  --button-outline-bg: transparent;
+  --button-outline-bg-hover: #F3F4F6;
+  --button-outline-bg-active: #E5E7EB;
+  --button-outline-fg: #000000;
+  --button-outline-fg-hover: #000000;
+  --button-outline-border: #E5E7EB;
+  --button-outline-border-hover: #D1D5DB;
+
+  /* Button Colors - Secondary Variant */
+  --button-secondary-bg: #F3F4F6;
+  --button-secondary-bg-hover: #E5E7EB;
+  --button-secondary-bg-active: #D1D5DB;
+  --button-secondary-fg: #111827;
+  --button-secondary-fg-hover: #111827;
+
+  /* Button Colors - Ghost Variant */
+  --button-ghost-bg: transparent;
+  --button-ghost-bg-hover: #F3F4F6;
+  --button-ghost-bg-active: #E5E7EB;
+  --button-ghost-fg: #000000;
+  --button-ghost-fg-hover: #000000;
+
+  /* Button Colors - Link Variant */
+  --button-link-bg: transparent;
+  --button-link-bg-hover: transparent;
+  --button-link-bg-active: transparent;
+  --button-link-fg: #000000;
+  --button-link-fg-hover: #1a1a1a;
+  --button-link-underline: underline;
+  --button-link-underline-hover: underline;
+
+  /* Button Border */
+  --button-border: #E5E7EB;
+  --button-border-hover: #D1D5DB;
+  --button-border-focus: #3B82F6;
+
+  /* Button Border Radius */
+  --button-radius: 6px;
+  --button-radius-sm: 4px;
+  --button-radius-lg: 8px;
+
+  /* Button Height */
+  --button-height-sm: 32px;
+  --button-height-default: 40px;
+  --button-height-lg: 48px;
+
+  /* Button Padding */
+  --button-padding-sm: 8px 12px;
+  --button-padding-default: 8px 16px;
+  --button-padding-lg: 12px 24px;
+
+  /* Button Font */
+  --button-font-size-sm: 14px;
+  --button-font-size-default: 16px;
+  --button-font-size-lg: 16px;
+  --button-font-weight: 500;
+  --button-line-height: 1.5;
+
+  /* Button Focus */
+  --button-focus-ring: 0 0 0 2px #FFFFFF, 0 0 0 4px #3B82F6;
+  --button-focus-offset: 2px;
+
+  /* Button Transition */
+  --button-transition: all 150ms ease-in-out;
+
+  /* Button Disabled */
+  --button-disabled-opacity: 0.5;
+  --button-disabled-cursor: not-allowed;
+
+  /* Button Shadow */
+  --button-shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --button-shadow-default: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
+  --button-shadow-lg: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+
+  /* Button Icon */
+  --button-icon-size-sm: 14px;
+  --button-icon-size-default: 16px;
+  --button-icon-size-lg: 16px;
+  --button-icon-gap: 8px;
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Button Colors - Default Variant */
+    --button-bg: #FFFFFF;
+    --button-bg-hover: #E5E7EB;
+    --button-bg-active: #D1D5DB;
+    --button-fg: #000000;
+    --button-fg-hover: #000000;
+
+    /* Button Colors - Destructive Variant */
+    --button-destructive-bg: #DC2626;
+    --button-destructive-bg-hover: #B91C1C;
+    --button-destructive-bg-active: #991B1B;
+    --button-destructive-fg: #FFFFFF;
+    --button-destructive-fg-hover: #FFFFFF;
+
+    /* Button Colors - Outline Variant */
+    --button-outline-bg: transparent;
+    --button-outline-bg-hover: rgba(255, 255, 255, 0.1);
+    --button-outline-bg-active: rgba(255, 255, 255, 0.15);
+    --button-outline-fg: #FFFFFF;
+    --button-outline-fg-hover: #FFFFFF;
+    --button-outline-border: #374151;
+    --button-outline-border-hover: #4B5563;
+
+    /* Button Colors - Secondary Variant */
+    --button-secondary-bg: #1F2937;
+    --button-secondary-bg-hover: #374151;
+    --button-secondary-bg-active: #4B5563;
+    --button-secondary-fg: #F9FAFB;
+    --button-secondary-fg-hover: #F9FAFB;
+
+    /* Button Colors - Ghost Variant */
+    --button-ghost-bg: transparent;
+    --button-ghost-bg-hover: rgba(255, 255, 255, 0.1);
+    --button-ghost-bg-active: rgba(255, 255, 255, 0.15);
+    --button-ghost-fg: #FFFFFF;
+    --button-ghost-fg-hover: #FFFFFF;
+
+    /* Button Colors - Link Variant */
+    --button-link-bg: transparent;
+    --button-link-bg-hover: transparent;
+    --button-link-bg-active: transparent;
+    --button-link-fg: #FFFFFF;
+    --button-link-fg-hover: #E5E7EB;
+    --button-link-underline: underline;
+    --button-link-underline-hover: underline;
+
+    /* Button Border */
+    --button-border: #374151;
+    --button-border-hover: #4B5563;
+    --button-border-focus: #60A5FA;
+
+    /* Button Focus */
+    --button-focus-ring: 0 0 0 2px #000000, 0 0 0 4px #60A5FA;
+  }
+}

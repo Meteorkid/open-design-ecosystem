@@ -1,0 +1,43 @@
+/* Shadcn Select Design Tokens — aliases shadcn-base */
+@import url('../shadcn-base/tokens.css');
+
+:root {
+  /* Select Colors → base tokens */
+  --select-bg: var(--od-bg);
+  --select-border: var(--od-border);
+  --select-border-focus: var(--od-focus);
+  --select-border-error: var(--od-danger);
+  --select-text: var(--od-text);
+  --select-placeholder: var(--od-text-muted);
+  --select-disabled-bg: var(--od-disabled-bg);
+  --select-disabled-text: var(--od-disabled-text);
+  --select-dropdown-bg: var(--od-bg);
+  --select-dropdown-item-hover: var(--od-disabled-bg);
+  --select-dropdown-item-selected: var(--od-disabled-bg);
+
+  /* Select Typography → base tokens */
+  --select-font-family: var(--od-font-family);
+  --select-font-size-sm: var(--od-font-size-sm);
+  --select-font-size-default: var(--od-font-size-base);
+  --select-font-size-lg: var(--od-font-size-base);
+  --select-font-weight: var(--od-font-weight-normal);
+
+  /* Select Spacing → base tokens */
+  --select-padding-sm: var(--od-space-2) var(--od-space-3);
+  --select-padding-default: var(--od-space-2) var(--od-space-4);
+  --select-padding-lg: var(--od-space-3) var(--od-space-4);
+
+  /* Select Sizing → base tokens */
+  --select-height-sm: var(--od-height-sm);
+  --select-height-default: var(--od-height-default);
+  --select-height-lg: var(--od-height-lg);
+
+  /* Select Border Radius → base tokens */
+  --select-radius-sm: var(--od-radius-sm);
+  --select-radius-default: var(--od-radius-md);
+  --select-radius-lg: var(--od-radius-md);
+
+  /* Select Motion → base tokens */
+  --select-transition: var(--od-transition);
+  --select-focus-ring: var(--od-focus-ring);
+}

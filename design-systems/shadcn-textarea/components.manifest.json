@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "shadcn-textarea",
+  "components": [
+    {
+      "id": "textarea",
+      "name": "Textarea",
+      "description": "Multi-line text input with 3 sizes",
+      "category": "Forms",
+      "variants": [
+        {
+          "id": "sm",
+          "name": "Small",
+          "description": "Small textarea"
+        },
+        {
+          "id": "default",
+          "name": "Default",
+          "description": "Default textarea"
+        },
+        {
+          "id": "lg",
+          "name": "Large",
+          "description": "Large textarea"
+        }
+      ],
+      "states": [
+        {
+          "id": "default",
+          "name": "Default",
+          "description": "Normal appearance"
+        },
+        {
+          "id": "focus",
+          "name": "Focus",
+          "description": "Keyboard focused state"
+        },
+        {
+          "id": "error",
+          "name": "Error",
+          "description": "Validation error state"
+        },
+        {
+          "id": "disabled",
+          "name": "Disabled",
+          "description": "Non-interactive state"
+        }
+      ]
+    }
+  ]
+}

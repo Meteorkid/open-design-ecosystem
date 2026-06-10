@@ -1,0 +1,40 @@
+/* Shadcn Textarea Design Tokens — aliases shadcn-base */
+@import url('../shadcn-base/tokens.css');
+
+:root {
+  /* Textarea Colors → base tokens */
+  --textarea-bg: var(--od-bg);
+  --textarea-border: var(--od-border);
+  --textarea-border-focus: var(--od-focus);
+  --textarea-border-error: var(--od-danger);
+  --textarea-text: var(--od-text);
+  --textarea-placeholder: var(--od-text-muted);
+  --textarea-disabled-bg: var(--od-disabled-bg);
+  --textarea-disabled-text: var(--od-disabled-text);
+
+  /* Textarea Typography → base tokens */
+  --textarea-font-family: var(--od-font-family);
+  --textarea-font-size-sm: var(--od-font-size-sm);
+  --textarea-font-size-default: var(--od-font-size-base);
+  --textarea-font-size-lg: var(--od-font-size-base);
+  --textarea-font-weight: var(--od-font-weight-normal);
+
+  /* Textarea Spacing → base tokens */
+  --textarea-padding-sm: var(--od-space-2) var(--od-space-3);
+  --textarea-padding-default: var(--od-space-2) var(--od-space-4);
+  --textarea-padding-lg: var(--od-space-3) var(--od-space-4);
+
+  /* Textarea Sizing → base tokens */
+  --textarea-min-height-sm: 64px;
+  --textarea-min-height-default: 80px;
+  --textarea-min-height-lg: 96px;
+
+  /* Textarea Border Radius → base tokens */
+  --textarea-radius-sm: var(--od-radius-sm);
+  --textarea-radius-default: var(--od-radius-md);
+  --textarea-radius-lg: var(--od-radius-md);
+
+  /* Textarea Motion → base tokens */
+  --textarea-transition: var(--od-transition);
+  --textarea-focus-ring: var(--od-focus-ring);
+}
