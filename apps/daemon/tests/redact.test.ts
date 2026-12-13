@@ -36,7 +36,7 @@ describe('redactSecrets', () => {
     expect(redactSecrets('AWS_ACCESS_KEY_ID=AKIAIOSFODNN7EXAMPLE')).toBe(
       'AWS_ACCESS_KEY_ID=[REDACTED:aws_access_key]',
     );
-    expect(redactSecrets('GMAPS=AIzaSyD-Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa1')).toBe(
+    expect(redactSecrets('GMAPS=' + 'AIza' + '0'.repeat(35))).toBe(
       'GMAPS=[REDACTED:google_api_key]',
     );
   });
