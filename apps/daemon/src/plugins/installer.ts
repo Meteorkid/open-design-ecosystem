@@ -500,9 +500,10 @@ async function* installFromArchiveUrl(
       // tmpRoot/<files>. The filter rejects symlinks / hard links and
       // any path-traversal segment; we then surface those as a clean
       // install error instead of silently skipping unsafe entries.
-      await pipeline(
-        fs.createReadStream(archivePath),
-        tarExtract({
+      // tar v8: extract() takes a `file`/`input` option and returns a
+      // Promise; it is no longer a writable stream to pipeline into.
+      await tarExtract({
+          file: archivePath,
           cwd: tmpRoot,
           strip: 1,
           filter: (filePath, entry) => {
@@ -517,8 +518,7 @@ async function* installFromArchiveUrl(
             }
             return true;
           },
-        }) as NodeJS.WritableStream,
-      );
+      });
     } catch (err) {
       yield {
         kind: 'error',
