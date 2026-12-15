@@ -1,0 +1,24 @@
+name: tmp-lockfile
+on:
+  push:
+    branches: [deps/tar8-lock-sync]
+permissions:
+  contents: write
+jobs:
+  lock:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: deps/tar8-lock-sync
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: pnpm install --lockfile-only
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pnpm-lock.yaml
+          git commit -m "chore(deps): regenerate pnpm-lock.yaml (tar 8 + tools/penpot-sync sync)" || echo "no lock changes"
+          git push
